@@ -4,7 +4,7 @@ Trang tải **`vl`**: công cụ tạo dự án làm việc với AI theo chuẩ
 
 `vl` làm hai việc:
 
-- **Kiểm tra máy** (`vl doctor`): đã có đủ git, Node.js, Python đúng version chưa; thiếu thì gợi ý lệnh cài. Kiểm tra luôn `vl` có bản mới không.
+- **Kiểm tra máy** (`vl doctor`): đã có đủ git, Node.js, Python đúng version chưa; thiếu thì gợi ý lệnh cài. Báo luôn khi `vl` có bản mới.
 - **Tạo dự án mới** (`vl init`): dựng sẵn bộ khung chuẩn (`AGENTS.md`, `data/`, `.dev/`…) để làm việc với AI.
 
 Cài một lần, dùng mãi. Không cần quyền admin, không cần đăng nhập GitHub.
@@ -53,7 +53,13 @@ Trong file zip có sẵn hai hướng dẫn:
 
 ## Cập nhật
 
-Chạy `vl doctor`. Dòng cuối cho biết `vl` đang là bản mới nhất hay đã có bản mới, kèm link tải. Có bản mới thì tải zip mới và nhấp đúp `vl_doctor` như lúc cài: bản mới tự đè lên bản cũ. Các dự án đã tạo không bị ảnh hưởng.
+```sh
+vl update
+```
+
+`vl` kiểm tra bản mới, hỏi xác nhận, tự tải và thay bản cũ. Chỉ muốn xem có bản mới không: `vl update --check` (hoặc dòng cuối của `vl doctor`). Các dự án đã tạo không bị ảnh hưởng.
+
+`vl update` báo lỗi thì cập nhật bằng tay: tải zip mới ở trang Releases, nhấp đúp `vl_doctor` như lúc cài. Bản mới tự đè lên bản cũ.
 
 ## Gỡ cài đặt
 
